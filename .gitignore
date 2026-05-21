@@ -1,0 +1,19 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Scraping output data (must not be committed to GitHub)
+*.csv
+*.xlsx
+*.log
+
+# Environment folders
+.venv/
+venv/
+env/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
